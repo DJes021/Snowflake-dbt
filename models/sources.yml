@@ -1,0 +1,7 @@
+sources:
+  - name: demo
+    database: demo
+    schema: schema_demo
+    tables:
+      - name: bike  # enabled
+      - name: weather  # not enabled

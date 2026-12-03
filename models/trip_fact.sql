@@ -11,6 +11,8 @@ TIMESTAMPDIFF(SECOND, TO_TIMESTAMP(STARTED_AT), TO_TIMESTAMP(ENDED_AT))
 
 from {{ source('demo', 'bike') }}
 
+where RIDE_ID != 'bikeid'
+
 limit 10
 )
 
